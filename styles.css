@@ -1,0 +1,292 @@
+/* ------------------------------------------------------------------
+   Mike Axtman — portfolio
+   Set in Newsreader & IBM Plex Mono. No tracking. Built by hand.
+   ------------------------------------------------------------------ */
+
+:root {
+  --paper: #FAF8F3;
+  --ink: #1C1A17;
+  --hairline: #E3DDD2;
+  --gold: #8A6420;
+  --muted: #6E675D;
+  --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --mono: 'IBM Plex Mono', ui-monospace, monospace;
+}
+
+html {
+  background: var(--paper);
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--hairline);
+}
+
+::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+  border-radius: 1px;
+}
+
+input:focus-visible {
+  outline-offset: 5px;
+}
+
+/* Links share one treatment site-wide: ink text, hairline-weight gold
+   underline that thickens and warms on hover. */
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 4px;
+  transition: color 200ms ease;
+}
+
+a:hover {
+  color: var(--gold);
+  text-decoration-thickness: 2px;
+}
+
+/* Layout ----------------------------------------------------------- */
+
+.page {
+  min-height: 100vh;
+}
+
+.column {
+  max-width: 66ch;
+  margin-left: clamp(1.5rem, 10vw, 9rem);
+  padding: clamp(2.5rem, 6vh, 4.5rem) 1.5rem 0 0;
+}
+
+/* Skip link -------------------------------------------------------- */
+
+.skip-link {
+  position: absolute;
+  left: clamp(1.5rem, 10vw, 9rem);
+  top: -4rem;
+  z-index: 10;
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--hairline);
+  padding: 0.5rem 0.875rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Nav -------------------------------------------------------------- */
+
+.site-nav {
+  display: flex;
+  gap: 2rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+/* Hero ------------------------------------------------------------- */
+
+.hero {
+  margin-top: clamp(4rem, 12vh, 7rem);
+  animation: hero-in 600ms cubic-bezier(0.25, 0.6, 0.3, 1) backwards;
+}
+
+@keyframes hero-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero h1 {
+  font-size: clamp(1.75rem, 4vw, 2.375rem);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.hero p {
+  margin: 1.25rem 0 0 0;
+  max-width: 60ch;
+}
+
+.hero strong {
+  font-weight: 600;
+}
+
+.coldread-form {
+  margin-top: 2.5rem;
+  display: flex;
+  align-items: baseline;
+  gap: 1.5rem;
+  max-width: 60ch;
+}
+
+.coldread-form input {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  color: var(--ink);
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--hairline);
+  padding: 0.5rem 0;
+  transition: border-color 200ms ease;
+}
+
+.coldread-form input:focus {
+  border-bottom-color: var(--gold);
+}
+
+.coldread-form button {
+  flex: 0 0 auto;
+  font-family: var(--mono);
+  font-size: 0.875rem;
+  color: var(--gold);
+  background: transparent;
+  border: none;
+  padding: 0.5rem 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+  transition: text-decoration-thickness 200ms ease;
+}
+
+.coldread-form button:hover {
+  text-decoration-thickness: 2px;
+}
+
+.hero-links {
+  margin: 2rem 0 0 0;
+  display: flex;
+  gap: 1.75rem;
+  font-family: var(--mono);
+  font-size: 0.8125rem;
+}
+
+/* Sections --------------------------------------------------------- */
+
+.work,
+.about {
+  margin-top: clamp(5rem, 14vh, 8rem);
+}
+
+.section-label {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Work list -------------------------------------------------------- */
+
+.work-list {
+  list-style: none;
+  margin: 1.5rem 0 0 0;
+  padding: 0;
+}
+
+.work-list li {
+  border-top: 1px solid var(--hairline);
+  padding: 1.75rem 0;
+}
+
+.work-list h3 {
+  font-size: 1.1875rem;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.work-list p {
+  margin: 0.5rem 0 0 0;
+  max-width: 60ch;
+}
+
+.work-list p.work-meta {
+  margin-top: 0.875rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+.work-list .bench h3,
+.work-list .bench p {
+  color: var(--muted);
+}
+
+/* About ------------------------------------------------------------ */
+
+.about p {
+  margin: 1.25rem 0 0 0;
+  max-width: 60ch;
+}
+
+.about h2 + p {
+  margin-top: 1.5rem;
+}
+
+/* Colophon --------------------------------------------------------- */
+
+.colophon {
+  margin-top: clamp(5rem, 14vh, 8rem);
+  border-top: 1px solid var(--hairline);
+  padding: 1.75rem 0 clamp(3rem, 8vh, 5rem) 0;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+.colophon p {
+  margin: 0;
+}
+
+.colophon p.colophon-links {
+  margin-top: 1rem;
+  display: flex;
+  gap: 1.75rem;
+}
+
+/* Reduced motion --------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

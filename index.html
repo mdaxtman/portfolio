@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mike Axtman — Frontend Engineer</title>
+  <meta name="description" content="Frontend engineer, eleven years. React, TypeScript, and the judgment to know when not to use them.">
+  <meta name="theme-color" content="#FAF8F3">
+  <meta property="og:title" content="Mike Axtman — Frontend Engineer">
+  <meta property="og:description" content="Don’t read my resume. Paste a job description and coldread will tell you — honestly — whether I fit.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page">
+    <div class="column">
+
+      <header>
+        <nav aria-label="Site" class="site-nav">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#colophon">Colophon</a>
+        </nav>
+      </header>
+
+      <main id="main">
+
+        <section id="hero" aria-labelledby="site-title" class="hero">
+          <h1 id="site-title">Mike Axtman</h1>
+          <p>Frontend engineer, eleven years. React, TypeScript, and the judgment to know when not to use them.</p>
+          <p>Don’t read my resume. <strong>Paste a job description</strong> and coldread will tell you — honestly — whether I fit. Including when I don’t.</p>
+
+          <form id="coldread-form" class="coldread-form">
+            <input type="text" name="jd" aria-label="Job description — routes to coldread" placeholder="paste a job description…">
+            <button type="submit">run coldread →</button>
+          </form>
+
+          <p class="hero-links">
+            <a href="https://github.com/mdaxtman">GitHub</a>
+            <a href="mailto:mdaxtman@gmail.com">Email</a>
+            <a href="#">Résumé (PDF)</a>
+          </p>
+        </section>
+
+        <section id="work" aria-labelledby="work-label" class="work">
+          <h2 id="work-label" class="section-label">Selected Work</h2>
+
+          <ul class="work-list">
+
+            <li>
+              <h3><a href="https://coldread.example.com">coldread</a></h3>
+              <p>Takes my career history and a job description; returns a fit assessment honest enough to tell you no.</p>
+              <p class="work-meta">PYTHON · AI PIPELINE · 2026 · LIVE</p>
+            </li>
+
+            <li>
+              <h3><a href="https://vest-backtest.example.com">Vest Backtest</a></h3>
+              <p>Models historical TSLA RSU vest outcomes against index reinvestment, because “should I sell my vests?” deserved math instead of vibes.</p>
+              <p class="work-meta">REACT · TYPESCRIPT · 2026 · LIVE</p>
+            </li>
+
+            <li>
+              <h3>booey</h3>
+              <p>Node dev-tooling server with a WebSocket UI that automated a linked-package workflow at Nordstrom; saved the team an estimated 15–20% of dev time.</p>
+              <p class="work-meta">NODE · WEBSOCKETS · 2019 · RETIRED</p>
+            </li>
+
+            <li>
+              <h3>cxify</h3>
+              <p>A pre-commit code formatter that encoded my team’s conventions before Prettier could; ran it once on the codebase and never argued about imports again.</p>
+              <p class="work-meta">NODE · 2020 · RETIRED</p>
+            </li>
+
+            <li>
+              <h3><a href="https://github.com/mdaxtman">Open Source</a></h3>
+              <p>26 merged PRs across eight Formidable repos, mostly nuka-carousel.</p>
+              <p class="work-meta">REACT · OSS · 2016 · SHIPPED</p>
+            </li>
+
+            <li class="bench">
+              <h3>—</h3>
+              <p>Next on the bench.</p>
+              <p class="work-meta">TBD · BENCH</p>
+            </li>
+
+          </ul>
+        </section>
+
+        <section id="about" aria-labelledby="about-label" class="about">
+          <h2 id="about-label" class="section-label">About</h2>
+
+          <p>Eleven years of frontend work: Formidable Labs, Nordstrom, Amazon, Tesla. Mostly React and TypeScript; before that, whatever the year demanded.</p>
+          <p>At Nordstrom I co-founded The Look — an editorial shopping feature that started as two engineers and a prototype and grew into a 35-person organization driving roughly $80–100M in annual revenue. I wrote the first version and stayed long enough to see it survive its own success.</p>
+          <p>Then six years at Amazon across four teams: governance consoles for Service Catalog and Control Tower, an AI workflow-automation alpha called QuickAutomate, and retail. Different orgs, same job — ship the console, keep it fast, keep it honest about what it can do.</p>
+          <p>The recurring themes are unglamorous: accessibility remediation, design-system migrations, and bundle-size incidents — including a SEV-2 closed with a 95% reduction. I cut over-engineered dependency chains when I find them; sometimes that means trading long-term reuse for shipping five weeks late instead of never.</p>
+          <p>Now at Tesla. Off hours: fourteen-hour briskets and sleight-of-hand card work.</p>
+        </section>
+
+      </main>
+
+      <footer id="colophon" class="colophon">
+        <p>SET IN NEWSREADER &amp; IBM PLEX MONO · NO TRACKING · BUILT BY HAND · 2026</p>
+        <p class="colophon-links">
+          <a href="https://github.com/mdaxtman">GitHub</a>
+          <a href="mailto:mdaxtman@gmail.com">Email</a>
+          <a href="https://linkedin.com/">LinkedIn</a>
+        </p>
+      </footer>
+
+    </div>
+  </div>
+
+  <script src="/main.js"></script>
+</body>
+</html>
